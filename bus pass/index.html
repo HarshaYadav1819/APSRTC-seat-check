@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>APSRTC Seat Check</title>
+</head>
+<body>
+    <h1 align="center">Welcome to APSRTC</h1>
+
+    <table>
+        <tr>
+            <td>
+                <img src="../bus pass/image.jpeg" width="500">
+            </td>
+
+            <td>
+                <h2>Checking Seat Availability</h2>
+                <input type="text" id="seatInput" placeholder="Enter yes / no"><br><br>
+                <button id="seatBtn">Next</button>
+
+      
+                <div id="ageSection" style="display:none;">
+                    <h3>Enter the Age</h3>
+                    <input type="number" id="ageInput" placeholder="Enter your age"><br><br>
+                    <button id="ageBtn">Next</button>
+                </div>
+
+                <div id="adharSection" style="display:none;">
+                    <h4>Checking Aadhaar</h4>
+                    <input type="text" id="adharInput" placeholder="Enter yes / no"><br><br>
+                    <button id="adharBtn">Next</button><br><br>
+                </div>
+
+              
+                <div id="submitSection" style="display:none;">
+                    <button id="submitBtn" align="center">Submit</button>
+                </div>
+
+                <!-- Output -->
+                <div id="output" style="margin-top:20px; font-weight:bold;"></div>
+            </td>
+        </tr>
+    </table>
+
+    <script src="bus.js"></script>
+</body>
+</html>
